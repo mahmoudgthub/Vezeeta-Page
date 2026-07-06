@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Reservation</title>
+
+   <!-- Bootstrap RTL -->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" >
+
+   <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+   <!-- CSS File -->
+   <link rel="stylesheet" href="css/Reservation.css">
+
+   <!-- Cairo font -->
+   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+   <!-- intl-tel-input library -->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@25.3.2/build/css/intlTelInput.css">
+
+</head>
+
+<body>
+
+   <!-- Header -->
+<nav class="navbar navbar-expand-lg navbar-dark shadow-sm">
+    <div class="container d-flex justify-content-between align-items-center">
+         <!-- Navbar Content -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav align-items-lg-center">
+                <!-- Country  -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle text-white"href="#" role="button" data-bs-toggle="dropdown">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Egypt.svg/1920px-Flag_of_Egypt.svg.png" width="25" class="me-1"> مصر
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Egypt.svg/1920px-Flag_of_Egypt.svg.png" width="20"> مصر</a></li>
+                        <li><a class="dropdown-item" href="#"><img src="https://i.ebayimg.com/images/g/q0kAAOSwAY5kZRsT/s-l1600.webp" width="20"> السعودية </a></li>
+                        <li><a class="dropdown-item" href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_United_Arab_Emirates.svg/1920px-Flag_of_the_United_Arab_Emirates.svg.png" width="20">  الإمارات</a></li>
+                        <li><a class="dropdown-item" href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREb_FXW93C3Mdp7y0UUBWvdUBHWv-7qY0HLs8jpgSuVQ&s=10" width="20"> لبنان</a></li>
+                    </ul>
+                </li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="#">English</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="Contact Us.html">اتصل بنا</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="Doctors.html">فيزيتا للأطباء</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="login.html">دخول</a></li>
+                    <li class="nav-item ms-lg-3"><button onclick="window.location.href='Register.html'" class="btn btn-outline-light">  انضم الآن</button></li>
+            </ul>
+        </div>
+        <!-- Toggle Button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <!-- Logo -->
+        <div>
+            <button id="themeBtn" class="btn btn-outline-light">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <a class="navbar-brand ms-lg-4" href="index.html">
+                <img src="img/vezeeta logo .webp" alt="Vezeeta Logo">
+            </a>
+        </div>
+    </div>
+</nav>
+
+   <!-- Main Content -->
+   <main class="main-content">
+      <div class="container">
+         <div class="row justify-content-center g-4">
+
+            <!-- Right Column: Doctor Card -->
+            <div class="col-12 col-lg-4 col-xl-4">
+               <div class="doctor-card">
+                  <div class="doctor-card__top">
+
+                     <div class="doctor-card__avatar-wrap">
+                        <img src="img/noha-nabil-psychiatry_20250516151757385.jpg" alt="نهي نبيل"
+                           class="doctor-card__avatar">
+                     </div>
+
+                     <div class="doctor-card__info">
+                        <h3 class="doctor-card__prefix">خبيرة نفسية <span class="doctor-card__name"> نهي نبيل</span>
+                        </h3>
+                        <p class="doctor-card__specialty">خبيرة نفسية</p>
+                     </div>
+
+                  </div>
+                  <div class="doctor-card__bottom">
+                     <p class="doctor-card__appointment">
+                        <span class="appointment-time">اليوم 7 يوليو - 6 مساءاً</span>
+                        <span class="appointment-label"> ، الدخول بميعاد محدد</span>
+                     </p>
+                  </div>
+               </div>
+            </div>
+
+            <!-- Left Column: Booking Form -->
+            <div class="col-12 col-lg-6 col-xl-5">
+               <div class="booking-card">
+                  <div class="booking-card__header">
+                     <h2 class="booking-card__title">ادخل بيـانات الحجز</h2>
+                  </div>
+                  <div class="booking-card__body">
+                     <form novalidate>
+
+                        <!-- Patient Name -->
+                        <div class="form-group mb-4">
+                           <div class="input-wrapper">
+                              <span class="input-icon"><i class="bi bi-person"></i></span>
+                              <input type="text" class="form-input" placeholder="إسم المريض الذي سيقوم بالكشف" required>
+                           </div>
+                        </div>
+
+                        <!-- Mobile Number -->
+                        <div class="form-group mb-4">
+                           <!-- <div class="input-wrapper input-wrapper--phone">
+                              <span class="input-icon"><i class="bi bi-telephone"></i></span>
+                              <input id="phone" type="tel" class="form-input" placeholder="رقم الموبايل"
+                                 aria-label="رقم الموبايل">
+
+                           </div> -->
+
+                           <div class="input-wrapper input-wrapper--phone">
+                              <span class="input-icon">
+                                 <i class="bi bi-telephone"></i>
+                              </span>
+
+                              <input id="phone" type="tel" class="form-input phone-input" placeholder="رقم الموبايل" required>
+                           </div>
+
+                        </div>
+
+                        <!-- Email -->
+                        <div class="form-group mb-5">
+                           <div class="input-wrapper">
+                              <span class="input-icon"><i class="bi bi-envelope"></i></span>
+                              <input type="email" class="form-input" placeholder="البريد الإلكتروني (إختياري)"
+                                 aria-label="البريد الإلكتروني">
+                           </div>
+                        </div>
+
+                        <!-- Buttons -->
+                        <div class="d-flex gap-3 justify-content-between">
+                           <button onclick="window.location.href='home.html'" type="button" class="btn btn-book flex-grow-1">احجز</button>
+                           <!-- <a href="home.html" class="btn btn-danger px-5 py-2">احجز</a>
+                           <a href="Doctor Profile.html" class="btn btn-danger px-5 py-2">الغاء</a> -->
+                           <button onclick="window.location.href='Doctors.html'" type="button" class="btn btn-cancel">إلغاء</button>
+                        </div>
+
+                     </form>
+                  </div>
+               </div>
+            </div>
+
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer py-5">
+    <div class="container">
+        <div class="row g-4">
+            <!-- Vezeeta -->
+            <div class="col-12 col-md-6 col-lg">
+                <img src="img/vezeeta logo .webp"
+                     class="logo mb-3"
+                     alt="Logo">
+                <ul class="list-unstyled">
+                    <li><a href="#">من نحن</a></li>
+                    <li><a href="#">فريق فيزيتا</a></li>
+                    <li><a href="#">وظائف</a></li>
+                    <li><a href="#">الصحافة</a></li>
+                </ul>
+            </div>
+            <!-- Search -->
+            <div class="col-12 col-md-6 col-lg">
+                <h5>ابحث عن طريق</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#">التخصص</a></li>
+                    <li><a href="#">المنطقة</a></li>
+                    <li><a href="#">التأمين</a></li>
+                    <li><a href="#">المستشفى</a></li>
+                    <li><a href="#">المركز</a></li>
+                </ul>
+            </div>
+            <!-- Doctor -->
+            <div class="col-12 col-md-6 col-lg">
+                <h5>هل أنت طبيب ؟</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#">انضم إلى أطباء فيزيتا</a></li>
+                </ul>
+            </div>
+            <!-- Help -->
+            <div class="col-12 col-md-6 col-lg">
+                <h5>تحتاج المساعدة ؟</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#">مكتبة طبية</a></li>
+                    <li><a href="#">اتصل بنا</a></li>
+                    <li><a href="#">شروط الاستخدام</a></li>
+                    <li><a href="#">اتفاقية الخصوصية</a></li>
+                    <li><a href="#">اتفاقية الخصوصية للأطباء</a></li>
+                </ul>
+            </div>
+            <!-- Apps -->
+            <div class="col-12 col-md-6 col-lg apps text-center">
+                <a href="https://play.google.com/store" target="_blank">
+                <img src="img/google-play-badge.webp"
+                     class="store-img "
+                     alt="Google Play">
+                </a>
+                <a href="https://www.apple.com/app-store/" target="_blank">
+                <img src="img/app-store-badge.webp"
+                      class="store-img"
+                     alt="App Store"> 
+                </a>
+                <div class="social">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+   <!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+   <!-- intl-tel-input library link -->
+   <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@25.3.2/build/js/intlTelInput.min.js"></script>
+ 
+    <!-- intl-tel-input library Script -->
+   <script>
+      const input = document.querySelector("#phone");
+
+      window.intlTelInput(input, {
+         initialCountry: "eg",
+         preferredCountries: ["eg", "sa", "ae"],
+         separateDialCode: true,
+         rtl: true
+      });
+   </script>
+
+</body>
+
+</html>

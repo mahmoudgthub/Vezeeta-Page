@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctors</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/Doctors.css">
+    <link rel="stylesheet" href="css/dark.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav align-items-lg-center">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Egypt.svg/1920px-Flag_of_Egypt.svg.png" width="25" class="me-1" alt="مصر"> مصر
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Egypt.svg/1920px-Flag_of_Egypt.svg.png" width="20" alt="مصر"> مصر</a></li>
+                            <li><a class="dropdown-item" href="#"><img src="https://i.ebayimg.com/images/g/q0kAAOSwAY5kZRsT/s-l1600.webp" width="20" alt="السعودية"> السعودية </a></li>
+                            <li><a class="dropdown-item" href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_United_Arab_Emirates.svg/1920px-Flag_of_the_United_Arab_Emirates.svg.png" width="20" alt="الإمارات"> الإمارات</a></li>
+                            <li><a class="dropdown-item" href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREb_FXW93C3Mdp7y0UUBWvdUBHWv-7qY0HLs8jpgSuVQ&s=10" width="20" alt="لبنان"> لبنان</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="#">English</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="Contact Us.html">اتصل بنا</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="Doctors.html">فيزيتا للأطباء</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="login.html">دخول</a></li>
+                    <li class="nav-item ms-lg-3"><button onclick="window.location.href='Register.html'" class="btn btn-outline-light">انضم الآن</button></li>
+                </ul>
+            </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div>
+                <button id="themeBtn" class="btn btn-outline-light">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <a class="navbar-brand ms-lg-4" href="index.html">
+                    <img src="img/vezeeta logo .webp" alt="Vezeeta Logo">
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h3>احجز الآن مع خبيرة نفسية نهي نبيل</h3>
+                <h5>١٥٠٠٠ دكتور - ٩٠٠٠ استاذ واستشاري - اكثر من ٤٠ تخصص</h5>
+            </div>
+            <div class="search-wrapper shadow">
+                <div class="row g-0 flex-row-reverse">
+                    <div class="col-lg-2">
+                        <button class="btn search-btn w-100 h-100">
+                            <i class="fa-solid fa-magnifying-glass"></i> ابحث
+                        </button>
+                    </div>
+                    <div class="col-lg border-start">
+                        <div class="search-item">
+                            <small>أو اكتب اسم</small>
+                            <input type="text" class="doctor-input" placeholder="الدكتور أو المستشفى">
+                        </div>
+                    </div>
+                    <div class="col-lg border-start">
+                        <div class="search-item">
+                            <small>أنا مشترك في تأمين</small>
+                            <div class="dropdown">
+                                <button class="btn search-dropdown w-100 text-end d-flex justify-content-between align-items-center" id="insuranceBtn" data-bs-toggle="dropdown">
+                                    <i class="fa-solid fa-shield-halved icon"></i>
+                                    <span id="insuranceText">اختر التأمين</span>
+                                    <i class="fa-solid fa-chevron-down arrow"></i>
+                                </button>
+                                <ul class="dropdown-menu w-100">
+                                    <li><a class="dropdown-item insurance-item" href="#">لا يوجد</a></li>
+                                    <li><a class="dropdown-item insurance-item" href="#">ميديكال</a></li>
+                                    <li><a class="dropdown-item insurance-item" href="#">جلوب ميد</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg border-start">
+                        <div class="search-item">
+                            <small>في منطقة</small>
+                            <div class="dropdown">
+                                <button class="btn search-dropdown w-100 text-end d-flex justify-content-between align-items-center" id="areaBtn" data-bs-toggle="dropdown">
+                                    <i class="fa-solid fa-map-location-dot icon"></i>
+                                    <span id="areaText">اختر المنطقة</span>
+                                    <i class="fa-solid fa-chevron-down arrow"></i>
+                                </button>
+                                <ul class="dropdown-menu w-100" id="areaList">
+                                    <li class="dropdown-item text-muted">اختر المحافظة أولاً</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg border-start">
+                        <div class="search-item">
+                            <small>في محافظة</small>
+                            <div class="dropdown">
+                                <button class="btn search-dropdown w-100 text-end d-flex justify-content-between align-items-center" id="govBtn" data-bs-toggle="dropdown">
+                                    <i class="fa-solid fa-location-dot icon"></i>
+                                    <span id="govText">اختر المحافظة</span>
+                                    <i class="fa-solid fa-chevron-down arrow"></i>
+                                </button>
+                                <ul class="dropdown-menu w-100">
+                                    <li><a href="#" class="dropdown-item gov-item">القاهرة</a></li>
+                                    <li><a href="#" class="dropdown-item gov-item">الجيزة</a></li>
+                                    <li><a href="#" class="dropdown-item gov-item">الإسكندرية</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg border-start">
+                        <div class="search-item">
+                            <small>أنا أبحث عن دكتور</small>
+                            <div class="dropdown">
+                                <button class="btn search-dropdown w-100 text-end d-flex justify-content-between align-items-center" id="specialityBtn" data-bs-toggle="dropdown">
+                                    <i class="fa-solid fa-stethoscope icon"></i>
+                                    <span id="specialityText">اختر التخصص</span>
+                                    <i class="fa-solid fa-chevron-down arrow"></i>
+                                </button>
+                                <ul class="dropdown-menu w-100">
+                                    <li><a href="#" class="dropdown-item speciality-item">باطنة</a></li>
+                                    <li><a href="#" class="dropdown-item speciality-item">أسنان</a></li>
+                                    <li><a href="#" class="dropdown-item speciality-item">نفسية</a></li>
+                                    <li><a href="#" class="dropdown-item speciality-item">عظام</a></li>
+                                    <li><a href="#" class="dropdown-item speciality-item">عيون</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="main-content">
+        <div class="container mt-5">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="sidebar">
+                        <div class="sidebar-header">
+                            <h3>حدد بحثك</h3>
+                        </div>
+                        <div class="filter-box">
+                            <div class="filter-title">
+                                <span><i class="bi bi-mortarboard-fill me-2"></i>اللقب</span>
+                                <i class="bi bi-chevron-down arrow"></i>
+                            </div>
+                            <div class="filter-content active">
+                                <label><input type="checkbox"> أستاذ</label>
+                                <label><input type="checkbox"> مدرس</label>
+                                <label><input type="checkbox"> استشاري</label>
+                                <label><input type="checkbox"> أخصائي</label>
+                            </div>
+                        </div>
+                        <div class="filter-box">
+                            <div class="filter-title">
+                                <span><i class="bi bi-person-fill me-2"></i>النوع</span>
+                                <i class="bi bi-chevron-down arrow"></i>
+                            </div>
+                            <div class="filter-content active">
+                                <label><input type="checkbox"> دكتور</label>
+                                <label><input type="checkbox"> دكتورة</label>
+                            </div>
+                        </div>
+                        <div class="filter-box border-0">
+                            <div class="filter-title">
+                                <span><i class="bi bi-cash me-2"></i>سعر الكشف</span>
+                                <i class="bi bi-chevron-down arrow"></i>
+                            </div>
+                            <div class="filter-content active">
+                                <label><input type="radio" name="price"> الكل</label>
+                                <label><input type="radio" name="price"> من 0 إلى 100</label>
+                                <label><input type="radio" name="price"> من 101 إلى 200</label>
+                                <label><input type="radio" name="price"> من 201 إلى 300</label>
+                                <label><input type="radio" name="price"> من 301 إلى 400</label>
+                                <label><input type="radio" name="price"> من 401 إلى 500</label>
+                                <label><input type="radio" name="price"> من 501 إلى 600</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-9">
+                    <div class="card doctor-card p-3 mb-4">
+                        <div class="row align-items-center">
+                            <div class="col-lg-2 text-center">
+                                <img src="img/noha-nabil-psychiatry_20250516151757385.jpg" class="img-fluid doctor-img" alt="Doctor">
+                            </div>
+                            <div class="col-lg-7">
+                                <h4 class="text-primary fw-bold">د. نهي نبيل</h4>
+                                <p class="text-muted">اخصائي أمراض نفسية</p>
+                                <p class="stars">⭐⭐⭐⭐⭐</p>
+                                <div class="info"><i class="fa-solid fa-stethoscope"></i> اخصائى نفسى متخصص في استشارات اسرية، نفسي بالغين</div>
+                                <div class="info"><i class="fa-solid fa-location-dot"></i> مدينة نصر - القاهرة</div>
+                                <div class="info"><i class="fa-solid fa-money-bill-wave"></i> الكشف: 320 جنيه</div>
+                                <div class="info"><i class="fa-solid fa-clock"></i> مدة الانتظار: 13 دقيقة</div>
+                            </div>
+                            <div class="col-lg-3 text-center">
+                                <button onclick="window.location.href='Doctor Profile.html'" class="btn btn-danger w-100">احجز الآن</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card doctor-card p-3 mb-4">
+                        <div class="row align-items-center">
+                            <div class="col-lg-2 text-center">
+                                <img src="img/doctor-hesham-hegazy.jpg" class="img-fluid doctor-img" alt="Doctor">
+                            </div>
+                            <div class="col-lg-7">
+                                <h4 class="text-primary fw-bold">د. هشام حجازي</h4>
+                                <p class="text-muted">استشاري أمراض نفسية</p>
+                                <p class="stars">⭐⭐⭐⭐⭐</p>
+                                <div class="info"><i class="fa-solid fa-stethoscope"></i> استشاري نفسى متخصص في استشارات اسرية، نفسي بالغين</div>
+                                <div class="info"><i class="fa-solid fa-location-dot"></i> سموحة - الاسكندرية</div>
+                                <div class="info"><i class="fa-solid fa-money-bill-wave"></i> الكشف: 300 جنيه</div>
+                                <div class="info"><i class="fa-solid fa-clock"></i> مدة الانتظار: 15 دقيقة</div>
+                            </div>
+                            <div class="col-lg-3 text-center">
+                                <button class="btn btn-danger w-100">احجز الآن</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card doctor-card p-3 mb-4">
+                        <div class="row align-items-center">
+                            <div class="col-lg-2 text-center">
+                                <img src="img/doctor-moustafa.webp" class="img-fluid doctor-img" alt="Doctor">
+                            </div>
+                            <div class="col-lg-7">
+                                <h4 class="text-primary fw-bold">د. مصطفي عبد الرحيم</h4>
+                                <p class="text-muted">استشاري جراحة الفم وزراعة الأسنان والحشوات التجميلية</p>
+                                <p class="stars">⭐⭐⭐⭐⭐</p>
+                                <div class="info"><i class="fa-solid fa-stethoscope"></i> استشاري جراحة الفم وزراعة الأسنان والحشوات التجميلية</div>
+                                <div class="info"><i class="fa-solid fa-location-dot"></i> المعادي - القاهرة</div>
+                                <div class="info"><i class="fa-solid fa-money-bill-wave"></i> الكشف: 450 جنيه</div>
+                                <div class="info"><i class="fa-solid fa-clock"></i> مدة الانتظار: 20 دقيقة</div>
+                            </div>
+                            <div class="col-lg-3 text-center">
+                                <button class="btn btn-danger w-100">احجز الآن</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer py-5 mt-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg">
+                    <img src="img/vezeeta logo .webp" class="logo mb-3" alt="Logo">
+                    <ul class="list-unstyled">
+                        <li><a href="#">من نحن</a></li>
+                        <li><a href="#">فريق فيزيتا</a></li>
+                        <li><a href="#">وظائف</a></li>
+                        <li><a href="#">الصحافة</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-6 col-lg">
+                    <h5>ابحث عن طريق</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">التخصص</a></li>
+                        <li><a href="#">المنطقة</a></li>
+                        <li><a href="#">التأمين</a></li>
+                        <li><a href="#">المستشفى</a></li>
+                        <li><a href="#">المركز</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-6 col-lg">
+                    <h5>هل أنت طبيب ؟</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">انضم إلى أطباء فيزيتا</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-6 col-lg">
+                    <h5>تحتاج المساعدة ؟</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">مكتبة طبية</a></li>
+                        <li><a href="#">اتصل بنا</a></li>
+                        <li><a href="#">شروط الاستخدام</a></li>
+                        <li><a href="#">اتفاقية الخصوصية</a></li>
+                        <li><a href="#">اتفاقية الخصوصية للأطباء</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-6 col-lg apps text-center">
+                    <a href="https://play.google.com/store" target="_blank">
+                        <img src="img/google-play-badge.webp" class="store-img" alt="Google Play">
+                    </a>
+                    <a href="https://www.apple.com/app-store/" target="_blank">
+                        <img src="img/app-store-badge.webp" class="store-img" alt="App Store"> 
+                    </a>
+                    <div class="social">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/Doctors.js"></script>
+    <script src="js/dark.js"></script>
+</body>
+</html>

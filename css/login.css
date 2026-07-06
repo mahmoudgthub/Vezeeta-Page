@@ -1,0 +1,388 @@
+/* VARIABLES & GLOBAL RESET */
+:root {
+  /* Colors */
+  --primary-blue: #0070cd;
+  --secondary-blue: #1a73c8;
+  --danger-red: #e52222;
+  --danger-red-hover: #c91b1b;
+  --bg-color: #dde2e8;
+  --text-dark: #333;
+  --text-gray: #666;
+  --border-color: #cccccc;
+  
+  /* Bootstrap Font Override */
+  --bs-font-sans-serif: 'Cairo', sans-serif;
+  --bs-body-font-family: 'Cairo', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Force Cairo Font on everything including form elements */
+body, input, button, select, textarea {
+  font-family: 'Cairo', sans-serif;
+}
+
+body {
+  background-color: var(--bg-color);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* NAVBAR SECTION */
+.navbar {
+  background-color: var(--primary-blue);
+  min-height: 60px;
+}
+
+.navbar-brand img {
+  width: 140px;
+}
+
+.nav-link-custom {
+  color: white !important;
+  margin-right: 15px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-link-custom:hover {
+  color: #dbeeff !important;
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.btn-outline-light {
+  border-radius: 2px;
+  font-size: 15px;
+  padding: 5px 18px;
+}
+
+@media (max-width: 991px) {
+  .navbar-collapse {
+    margin-top: 15px;
+  }
+  .navbar-nav {
+    text-align: center;
+  }
+  .nav-link-custom {
+    margin: 10px 0;
+  }
+  .btn-outline-light {
+    width: 100%;
+    margin-top: 15px;
+  }
+}
+
+/* MAIN LOGIN PAGE & CARD */
+.login-page {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.login-card {
+  width: 400px;
+  max-width: 520px;
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+.login-card-header {
+  background-color: var(--secondary-blue);
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card-header h1 {
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+.login-card-body {
+  padding: 24px 52px 28px;
+}
+
+/* FORM ELEMENTS */
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.form-group {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-gray);
+  margin-bottom: 6px;
+  text-align: right;
+}
+
+.required {
+  color: var(--danger-red);
+  font-size: 15px;
+  margin-right: 2px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="password"] {
+  width: 100%;
+  height: 38px;
+  border: 1.5px solid var(--border-color);
+  border-radius: 6px;
+  padding: 0 10px;
+  font-size: 14px;
+  color: var(--text-dark);
+  outline: none;
+  transition: border-color 0.2s ease;
+  direction: rtl;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="password"]:focus {
+  border-color: var(--secondary-blue);
+}
+
+.btn-login {
+  width: 100%;
+  height: 42px;
+  background-color: var(--danger-red);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-login:hover {
+  background-color: var(--danger-red-hover);
+}
+
+.form-options {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+  direction: rtl;
+}
+
+.remember-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-dark);
+  cursor: pointer;
+  flex-direction: row-reverse;
+}
+
+.remember-label input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+  accent-color: var(--secondary-blue);
+  margin: 0;
+}
+
+.forgot-link {
+  font-size: 13px;
+  color: var(--secondary-blue);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* SOCIAL LOGIN & DIVIDER */
+.divider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 22px 0 18px;
+  width: 100%;
+}
+
+.divider::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: #d9d9d9;
+  transform: translateY(-50%);
+}
+
+.divider-text {
+  position: relative;
+  background-color: #ffffff;
+  border: 1.5px solid var(--border-color);
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: #555;
+  z-index: 1;
+}
+
+.btn-facebook {
+  width: 100%;
+  height: 35px;
+  background-color: #3b5998;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  direction: rtl;
+  padding-right: 25px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-facebook:hover {
+  background-color: #2d4373;
+}
+
+.btn-facebook i {
+  padding-right: 75px;
+  font-size: 16px;
+}
+
+/* CARD FOOTER */
+.login-card-footer {
+  margin-top: 18px;
+  padding-top: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.signup-text {
+  font-weight: 700;
+  font-size: 13px;
+  color: rgb(116, 116, 112);
+}
+
+.join-link {
+  color: var(--secondary-blue);
+  text-decoration: none;
+  border-bottom: 2.5px solid var(--danger-red);
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.join-link:hover {
+  color: #1255a0;
+}
+
+/* MAIN FOOTER SECTION */
+.footer {
+  width: 100%;
+  margin-top: auto;
+  background: var(--primary-blue);
+  color: white;
+  padding: 50px 0;
+}
+
+.footer h5 {
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.footer ul {
+  padding: 0;
+}
+
+.footer ul li {
+  list-style: none;
+  margin-bottom: 10px;
+}
+
+.footer a {
+  color: #d8d8d8;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer a:hover {
+  color: white;
+}
+
+.logo {
+  width: 150px;
+}
+
+.store-img {
+  width: 150px;
+  display: block;
+  margin: 0 auto 12px;
+}
+
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.social a {
+  color: white;
+  font-size: 25px;
+  margin: 0 10px;
+}
+
+.social a:hover {
+  color: #0d6efd;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    text-align: center;
+  }
+  .logo {
+    margin: auto;
+    display: block;
+  }
+}

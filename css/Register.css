@@ -1,0 +1,490 @@
+/* --- Variables --- */
+:root {
+    --primary-blue: #0070cd;
+    --facebook-blue: #4267B2;
+    --primary-red: #e00000;
+    --text-dark: #333;
+    --text-muted: #777;
+    --border-color: #ccc;
+    --bg-page: #e9ecef;
+    --bg-white: #ffffff;
+    --font-family: 'Cairo', sans-serif;
+}
+
+/* --- Global Reset --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-family);
+}
+
+body {
+    background-color: var(--bg-page);
+    display: flex;
+    flex-direction: column; 
+    min-height: 100vh;
+}
+
+.main-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.register-card {
+    background-color: var(--bg-white);
+    width: 100%;
+    max-width: 650px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+/* --- Header Form --- */
+.register-header {
+    background-color: var(--primary-blue);
+    color: var(--bg-white);
+    text-align: center;
+    padding: 12px 0;
+}
+
+.register-header h2 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.register-body {
+    padding: 30px 40px;
+}
+
+/* --- Facebook Button --- */
+.btn-facebook {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--facebook-blue);
+    color: var(--bg-white);
+    border: none;
+    border-radius: 4px;
+    width: 260px;
+    margin: 0 auto;
+    padding: 0;
+    font-size: 14px;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.fb-text {
+    flex-grow: 1;
+    text-align: center;
+    padding: 6px;
+    font-weight: 600;
+}
+
+.fb-icon {
+    padding: 10px 15px;
+    border-right: 1px solid rgba(255, 255, 255, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+/* --- Separator --- */
+.separator-container {
+    position: relative;
+    text-align: center;
+    margin: 25px 0;
+}
+
+.separator-line {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background-color: var(--border-color);
+    z-index: 1;
+}
+
+.separator-text {
+    position: relative;
+    background-color: var(--bg-white);
+    padding: 0 10px;
+    color: var(--text-muted);
+    font-size: 14px;
+    z-index: 2;
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+}
+
+/* --- Form Layout --- */
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 13px;
+}
+
+/* Labels Section */
+.form-group label:not(.radio-label):not(.switch) {
+    width: 32%;
+    text-align: right;
+    padding-left: 15px;
+    font-size: 14px;
+    color: var(--text-dark);
+    font-weight: 600;
+    margin-bottom: 0;
+}
+
+.required {
+    color: var(--primary-red);
+    font-size: 12px;
+    margin-right: 3px;
+    vertical-align: top;
+}
+
+/* Inputs Section */
+.input-container {
+    flex: 1;
+    max-width: 65%;
+}
+
+.custom-form-control {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 13px;
+    color: var(--text-dark);
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.custom-form-control::placeholder {
+    color: #aaa;
+}
+
+.custom-form-control:focus {
+    border-color: var(--primary-blue);
+}
+
+/* --- Phone Input Specific --- */
+.phone-container {
+    display: flex;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.phone-container .custom-form-control {
+    border: none;
+    border-radius: 0;
+    flex-grow: 1;
+}
+
+.country-code {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 10px;
+    background-color: var(--bg-white);
+    border-right: 1px solid var(--border-color);
+    direction: ltr;
+    cursor: pointer;
+}
+
+.country-code img {
+    width: 20px;
+    border-radius: 2px;
+}
+
+.country-code i {
+    font-size: 10px;
+    color: var(--text-dark);
+}
+
+/* --- Radio Buttons --- */
+.radio-group {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    height: 40px;
+}
+
+.radio-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: var(--text-dark);
+    cursor: pointer;
+    margin-bottom: 0;
+}
+
+.radio-label input {
+    accent-color: var(--primary-blue);
+    width: 16px;
+    height: 16px;
+}
+
+/* --- Toggle Switch --- */
+.toggle-container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+}
+
+.toggle-text {
+    font-size: 14px;
+    color: var(--text-dark);
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 24px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #cbd5e1;
+    transition: .4s;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: .4s;
+}
+
+input:checked+.slider {
+    background-color: var(--primary-blue);
+}
+
+input:checked+.slider:before {
+    transform: translateX(20px);
+}
+
+.slider.round {
+    border-radius: 34px;
+}
+
+.slider.round:before {
+    border-radius: 50%;
+}
+
+/* --- Terms and Conditions --- */
+.agreement-group {
+    margin-top: -5px;
+}
+
+.terms-text {
+    font-size: 13px;
+    color: var(--text-muted);
+    text-align: right;
+    margin-bottom: 0;
+}
+
+.terms-text a {
+    color: var(--primary-blue);
+    text-decoration: none;
+}
+
+/* --- Submit Button --- */
+.submit-group {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.btn-submit {
+    background-color: var(--primary-red);
+    color: var(--bg-white);
+    border: none;
+    border-radius: 4px;
+    padding: 10px 45px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #c00000;
+}
+
+/* --- Footer of Form --- */
+.register-footer {
+    border-top: 1px solid var(--border-color);
+    padding: 15px 0 25px;
+    text-align: center;
+    background-color: var(--bg-white);
+}
+
+.register-footer p {
+    font-size: 14px;
+    color: #747470;
+    font-weight: 800;
+    margin-bottom: 0;
+}
+
+.register-footer a {
+    color: var(--primary-blue);
+    text-decoration: none;
+    border-bottom: 2px solid var(--primary-red);
+}
+
+/* --- start header section --- */
+.navbar {
+    background-color: var(--primary-blue);
+    min-height: 60px;
+}
+
+.navbar-brand img {
+    width: 140px;
+}
+
+.nav-link-custom {
+    color: white !important;
+    margin-right: 15px;
+    font-size: 15px;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.nav-link-custom:hover {
+    color: #dbeeff !important;
+}
+
+.navbar-toggler {
+    border: none;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+@media (max-width:991px) {
+    .navbar-collapse {
+        margin-top: 15px;
+    }
+
+    .navbar-nav {
+        text-align: center;
+    }
+
+    .nav-link-custom {
+        margin: 10px 0;
+    }
+
+    .btn-outline-light {
+        width: 100%;
+        margin-top: 15px;
+    }
+}
+
+.btn-outline-light {
+    border-radius: 2px;
+    font-size: 15px;
+    padding: 5px 18px;
+}
+/* --- End header section --- */
+
+/* --- Start Footer Section --- */
+.footer {
+    background: var(--primary-blue);
+    color: white;
+    text-align: center;
+    margin-top: auto;
+}
+
+.footer h5 {
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.footer ul {
+    padding: 0;
+}
+
+.footer ul li {
+    list-style: none;
+    margin-bottom: 10px;
+}
+
+.footer a {
+    color: #d8d8d8;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.footer a:hover {
+    color: white;
+}
+
+.logo {
+    width: 150px;
+}
+
+.store-img {
+    width: 150px;
+    display: block;
+    margin: 0 auto 12px;
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.social a {
+    color: white;
+    font-size: 20px;
+    margin: 0 10px;
+}
+
+.social a:hover {
+    color: #0d6efd;
+}
+
+@media (max-width:768px) {
+    .footer {
+        text-align: center;
+    }
+
+    .logo {
+        margin: auto;
+        display: block;
+    }
+}
+/* --- End Footer Section --- */

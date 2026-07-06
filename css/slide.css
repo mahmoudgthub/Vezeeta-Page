@@ -1,0 +1,419 @@
+
+
+
+/* start slide one */
+
+/* ===========================
+   Top Doctors
+=========================== */
+
+.top-doctors{
+    direction: rtl;
+    margin:60px 0;
+}
+
+.slider-box-one{
+    width: 90%;
+    height: 650px;
+    background:#fff;
+
+    border:1px solid #e8e8e8;
+
+    border-radius:18px;
+
+    padding:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    overflow: hidden;
+
+}
+
+.top-doctors h2{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    color:#222;
+
+}
+
+.top-doctors a{
+
+    text-decoration:none;
+
+    color:#0070CD;
+
+    font-weight:600;
+
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.specialties{
+
+    display:flex;
+
+    gap:10px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:30px;
+
+}
+
+.specialties button{
+
+    border:none;
+
+    background:#f3f5f8;
+
+    padding:10px 18px;
+
+    border-radius:30px;
+
+    transition:.3s;
+
+    cursor:pointer;
+
+}
+
+.specialties button:hover{
+
+    background:#0070CD;
+
+    color:#fff;
+
+}
+
+.specialties .active{
+
+    background:#0070CD;
+
+    color:#fff;
+
+}
+
+/* ===========================
+   Swiper
+=========================== */
+
+.doctorSwiper{
+
+    width:100%;
+
+    height:78%;
+
+}
+
+.doctorSwiper .swiper-slide{
+
+    height:calc((100% - 10px)/2)!important;
+
+    display:flex;
+
+}
+
+/* ===========================
+   Doctor Card
+=========================== */
+
+.doctor-card{
+
+    width:100%;
+
+    background:#fff;
+
+    border:1px solid #e5e5e5;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    transition:.3s;
+
+}
+
+.doctor-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+.doctor-img{
+
+    width:60%;
+
+    height:60%;
+
+    object-fit:cover;
+
+    display:block;
+    margin: auto;
+
+}
+
+.doctor-rating{
+
+    position:absolute;
+
+    top:10px;
+
+    right:10px;
+
+    background:#0070CD;
+
+    color:#fff;
+
+    padding:5px 12px;
+
+    border-radius:20px;
+
+    font-size:14px;
+
+}
+
+.doctor-card{
+
+    position:relative;
+
+}
+
+.doctor-info{
+
+    padding:10px;
+
+    text-align:center;
+
+}
+
+.doctor-info h5{
+
+    font-weight:700;
+    font-size: 15px;
+
+    margin-bottom:4px;
+
+}
+
+.speciality{
+
+    color:#0070CD;
+
+    display:block;
+    font-size: 15px;
+    margin-bottom:3px;
+
+}
+
+.doctor-info p{
+
+    color:#666;
+
+    margin-bottom:15px;
+
+}
+
+.doctor-info i{
+
+    color:#0070CD;
+
+    margin-left:5px;
+
+}
+
+/* ===========================
+   Button
+=========================== */
+
+.book-btn{
+
+    width:100%;
+
+    margin-top:6px;
+
+    border:none;
+
+    background:#0070CD;
+
+    color:#fff;
+
+    padding:6px;
+
+    border-radius:8px;
+    font-size: 12px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.book-btn:hover{
+
+    background:#0057a4;
+
+}
+
+/* ===========================
+   Arrows
+=========================== */
+
+.swiper-button-next,
+.swiper-button-prev{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    box-shadow:0 3px 10px rgba(0,0,0,.2);
+
+    color:#0070CD;
+
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after{
+
+    font-size:18px;
+
+    font-weight:bold;
+
+}
+
+/* end slide one */
+
+
+
+/* start slide tow */
+
+.speciality-slider{
+    direction: rtl;
+    background:#eef2f5;
+    padding:60px 0;
+}
+
+.specialitySwiper{
+    padding:10px 50px;
+}
+
+.speciality-card{
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.speciality-card:hover{
+    transform:translateY(-5px);
+}
+
+.speciality-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.speciality-card h5{
+    text-align:center;
+    padding:18px;
+    margin:0;
+    font-size:22px;
+    font-weight:600;
+}
+
+.specialitySwiper .swiper-button-next,
+.specialitySwiper .swiper-button-prev{
+    color:#0070cd;
+}
+
+
+/* end slide tow */
+
+/* start card one */
+.offers{
+    direction: rtl;
+    background: #f5f7fa;
+}
+
+.show-all{
+    text-decoration: none;
+    color: #0070cd;
+    font-weight: 600;
+}
+
+.offer-card{
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.offer-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,.12);
+}
+
+.offer-image{
+    position: relative;
+}
+
+.offer-image img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.discount{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #e60023;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.offer-body{
+    padding: 15px;
+    text-align: center;
+}
+
+.offer-body h5{
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.price{
+    margin-bottom: 10px;
+}
+
+.new-price{
+    color: #0070cd;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.old-price{
+    color: #999;
+    text-decoration: line-through;
+    margin-right: 10px;
+}
+
+.offer-body p{
+    color: #777;
+    margin: 0;
+}
+/* end card one */

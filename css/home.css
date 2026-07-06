@@ -1,0 +1,454 @@
+/* GENERAL RULES & VARIABLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+:root {
+    --primary-blue: #0073c6; 
+    --primary-red: #e3000f;
+    --primary-red-hover: #c2000c;
+    --text-gray: #777777;
+    --border-color: #E6E6E6;
+    --bg-white: #FFFFFF;
+    --bg-light-hover: #FAFAFA;
+    --border-radius-main: 8px; 
+    --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.12), 0 0 20px rgba(255, 255, 255, 0.15);
+    --transition-fast: 0.25s ease;
+}
+
+body {
+    background-color: #F8F8F8;
+    -webkit-font-smoothing: antialiased;
+}
+
+button, input { font-family: inherit; cursor: pointer; }
+input { cursor: text; }
+
+/* ==================================
+   ANIMATIONS (Keyframes)
+================================== */
+@keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(30px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+    0% { opacity: 0; transform: translateY(-30px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+/* أنيميشن الفوتر المخصص */
+@keyframes footerReveal {
+    0% { opacity: 0; transform: scale(0.96) translateY(20px); }
+    100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.animate-fade-in-up {
+    animation: fadeInUp 0.8s ease-out forwards;
+    opacity: 0; 
+}
+
+.animate-fade-in-down {
+    animation: fadeInDown 0.8s ease-out forwards;
+    opacity: 0;
+}
+
+.footer-item-animate {
+    animation: footerReveal 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    opacity: 0;
+}
+
+
+/* ==================================
+   NAVBAR & SLIDER
+================================== */
+
+/* ==================================
+   متغيرات الألوان الخاصة بالهيدر
+================================== */
+:root {
+    --primary-blue: #0073c6; 
+    --bg-white: #FFFFFF;
+    --transition-fast: 0.25s ease;
+}
+
+/* ==================================
+   تنسيقات الهيدر (Navbar)
+================================== */
+.navbar { 
+    background-color: var(--primary-blue); 
+    min-height: 54px; 
+    position: absolute; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    z-index: 1050; 
+    padding: 4px 0; 
+}
+
+.navbar-brand img { 
+    width: 115px; 
+}
+
+.nav-link-custom, .navbar-nav .dropdown-toggle { 
+    color: var(--bg-white) !important; 
+    margin-right: 12px; 
+    font-size: 13.5px; 
+    font-weight: 600; 
+    transition: var(--transition-fast); 
+    white-space: nowrap !important; 
+}
+
+.nav-link-custom:hover { 
+    color: #dbeeff !important; 
+}
+
+.navbar-toggler { 
+    border: none; 
+    padding: 4px; 
+}
+
+/* ==================================
+   تنسيقات أزرار الهيدر (انضم الآن & Dark Mode)
+================================== */
+.header-btn {
+    border-radius: 3px !important;
+    font-size: 12.5px !important;
+    padding: 3px 12px !important;
+    white-space: nowrap;
+    font-weight: 700;
+    border: 1px solid rgba(255, 255, 255, 0.75) !important;
+    background-color: transparent;
+    color: var(--bg-white);
+    transition: var(--transition-fast);
+}
+
+.header-btn:hover {
+    background-color: var(--bg-white);
+    color: var(--primary-blue) !important;
+}
+
+#themeBtn {
+    padding: 3px 9px !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 27px;
+}
+
+.navbar { background-color: var(--primary-blue); min-height: 54px; position: absolute; top: 0; left: 0; width: 100%; z-index: 1050; padding: 4px 0; }
+.navbar-brand img { width: 115px; }
+.nav-link-custom, .navbar-nav .dropdown-toggle { color: var(--bg-white) !important; margin-right: 12px; font-size: 13.5px; font-weight: 600; transition: var(--transition-fast); white-space: nowrap !important; }
+.nav-link-custom:hover { color: #dbeeff !important; }
+.navbar-toggler { border: none; padding: 4px; }
+
+/* تقليص وتنسيق أزرار الهيدر والـ Dark Mode لتطابق فيزيتا الأصلي */
+.header-btn {
+    border-radius: 3px !important;
+    font-size: 12.5px !important;
+    padding: 3px 12px !important;
+    white-space: nowrap;
+    font-weight: 700;
+    border: 1px solid rgba(255, 255, 255, 0.75) !important;
+}
+#themeBtn {
+    padding: 3px 9px !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 27px;
+}
+
+.slider-section { width: 100%; height: 100vh; }
+.slide-overlay { position: absolute; inset: 0; background: rgba(0, 0, 0, 0.25); pointer-events: none; }
+.hero-content-wrapper { pointer-events: none; padding-top: 110px; padding-bottom: 150px; }
+.hero-heading, .vezeeta-widget { pointer-events: auto; }
+.hero-heading { text-align: right; width: 100%; margin-top: 25px; }
+.hero-heading h1 { font-weight: 800; font-size: 28px; color: #ffffff; margin: 0; text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5); }
+
+/* VEZEETA SEARCH WIDGET */
+.vezeeta-widget { width: 100%; background-color: var(--bg-white); border-radius: var(--border-radius-main); box-shadow: var(--shadow-soft); border: 1px solid var(--border-color); overflow: visible; }
+.tabs-header { display: flex; background-color: var(--bg-white); border-radius: var(--border-radius-main) var(--border-radius-main) 0 0; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03); position: relative; z-index: 2; }
+.tab-btn { flex: 1; background: transparent; border: none; border-bottom: 3px solid var(--border-color); padding: 16px 0; transition: all var(--transition-fast); }
+.tab-content-wrapper { display: flex; align-items: center; justify-content: center; gap: 12px; }
+.tab-text { display: flex; flex-direction: column; text-align: right; }
+.tab-title { font-size: 18px; font-weight: 700; color: var(--text-gray); }
+.tab-subtitle { font-size: 13px; color: var(--text-gray); margin-top: 2px; }
+.tab-icon { font-size: 24px; color: var(--text-gray); }
+.tab-btn.active { border-bottom-color: var(--primary-blue); background-color: var(--bg-white); }
+.tab-btn.active .tab-title, .tab-btn.active .tab-icon { color: var(--primary-blue); }
+
+.search-body { padding: 20px; background-color: var(--bg-white); border-radius: 0 0 var(--border-radius-main) var(--border-radius-main); }
+.search-form { display: flex; border: 1px solid var(--border-color); border-radius: var(--border-radius-main); height: 70px; background-color: var(--bg-white); position: relative; }
+.search-field { flex: 1; display: flex; align-items: center; justify-content: space-between; padding: 0 15px; border-left: 1px solid var(--border-color); cursor: pointer; transition: background-color var(--transition-fast); position: relative; }
+.search-field:hover { background-color: var(--bg-light-hover); }
+.search-field:nth-child(4) { border-left: none; flex: 1.2; }
+.field-info { display: flex; flex-direction: column; justify-content: center; width: 100%; }
+.label-row { display: flex; align-items: center; gap: 6px; margin-bottom: 4px; }
+.field-icon { font-size: 14px; color: var(--primary-blue); }
+.field-label { font-size: 12px; font-weight: 600; color: var(--text-gray); }
+.field-value { font-size: 15px; font-weight: 700; color: var(--primary-blue); white-space: nowrap; }
+.doctor-text-input { width: 100%; border: none; background: transparent; font-size: 15px; font-weight: 700; color: var(--primary-blue); outline: none; padding: 0; }
+.doctor-text-input::placeholder { color: #a0a0a0; font-weight: 400; }
+
+.dropdown-options { position: absolute; top: 100%; right: 0; left: 0; background-color: var(--bg-white); border: 1px solid var(--border-color); border-radius: 0 0 8px 8px; box-shadow: 0 8px 166px rgba(0,0,0,0.1); list-style: none; padding: 5px 0; margin: 0; z-index: 1100; display: none; max-height: 220px; overflow-y: auto; }
+.dropdown-options.show { display: block; }
+.dropdown-options li { padding: 10px 15px; font-size: 14px; font-weight: 600; color: #444444; text-align: right; }
+.dropdown-options li:hover { background-color: #f0f7fd; color: var(--primary-blue); }
+
+.submit-btn { flex-basis: 150px; min-width: 130px; background-color: var(--primary-red); color: var(--bg-white); border: none; display: flex; align-items: center; justify-content: center; gap: 10px; transition: background-color var(--transition-fast); border-radius: calc(var(--border-radius-main) - 1px) 0 0 calc(var(--border-radius-main) - 1px); }
+.submit-btn:hover { background-color: var(--primary-red-hover); }
+.btn-text { font-size: 18px; font-weight: 700; }
+
+/* =======================================
+   Top Doctors (محاذاة كاملة وتوسيط)
+======================================= */
+/* =======================================
+   Top Doctors (تصميم مطابق للصورة تماماً)
+======================================= */
+.top-doctors {
+    direction: rtl;
+    margin: 60px auto;
+}
+
+/* تنسيق أزرار التخصصات */
+.btn-specialty {
+    background-color: #f8f9fa;
+    border: none;
+    color: #222;
+    padding: 6px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+.btn-specialty.active, .btn-specialty:hover {
+    background-color: #0070CD;
+    color: #fff;
+}
+
+/* إزالة الـ Padding الجانبي الذي يمنع محاذاة الكروت للكونتينر */
+.doctorSwiper {
+    width: 100%;
+    padding: 10px 0 20px 0 !important; 
+}
+
+/* تصميم الكارت */
+.doctor-card {
+    background: #fff;
+    border: 1px solid #e9ecef;
+    border-radius: 12px;
+    overflow: hidden; /* ضروري لقص أطراف الصورة لتأخذ شكل الكارت الدائري */
+    position: relative;
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%;
+}
+.doctor-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+/* ضبط الصورة لتملأ العرض بالكامل بدون فراغات */
+.doctor-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    object-position: top; /* لضمان ظهور الوجه بشكل جيد */
+    display: block;
+}
+
+/* التقييم أعلى اليسار كما في الصورة */
+.doctor-rating {
+    position: absolute;
+    top: 12px;
+    left: 12px; /* في العربية (RTL) اليسار سيبقى يساراً وهذا يطابق صورتك */
+    background: #0070CD;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    z-index: 2;
+}
+
+/* بيانات الطبيب */
+.doctor-info {
+    padding: 20px 15px;
+    text-align: center;
+}
+.doctor-info h5 {
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 6px;
+    color: #222;
+}
+.doctor-info .speciality {
+    color: #0070CD;
+    display: block;
+    font-size: 14px;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+.doctor-info p {
+    color: #777;
+    margin: 0;
+    font-size: 13px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+.doctor-info i {
+    color: #0070CD;
+}
+
+.doctorSwiper { width: 100%; height: auto; padding: 15px 0; /* زيادة الـ padding قليلاً لمنع قص الظل */ }
+
+.doctor-card { width: 100%; background: #fff; border: 1px solid #e5e5e5; border-radius: 10px; overflow: hidden; transition: .3s; position: relative; cursor: pointer; }
+.doctor-card:hover { transform: translateY(-6px); box-shadow: 0 10px 25px rgba(0,0,0,.15); }
+.doctor-img { width: 100%; height: 180px; object-fit: cover; display: block; } 
+.doctor-rating { position: absolute; top: 12px; right: 12px; background: rgba(0, 112, 205, 0.9); color: #fff; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: bold; backdrop-filter: blur(4px); }
+.doctor-info { padding: 15px 10px; text-align: center; }
+.doctor-info h5 { font-weight: 700; font-size: 15px; margin-bottom: 5px; color: #333; } 
+.speciality { color: #0070CD; display: block; font-size: 13px; margin-bottom: 5px; font-weight: 600; } 
+.doctor-info p { color: #666; margin-bottom: 10px; font-size: 12px; }
+.doctor-info i { color: #0070CD; margin-left: 4px; }
+
+/* تحسين أزرار الـ Swiper */
+.swiper-button-next, .swiper-button-prev { width: 40px; height: 40px; border-radius: 50%; background: #fff; box-shadow: 0 3px 10px rgba(0,0,0,.15); color: #0070CD; transition: 0.3s; }
+.swiper-button-next:hover, .swiper-button-prev:hover { background: #0070CD; color: #fff; }
+.swiper-button-next::after, .swiper-button-prev::after { font-size: 16px; font-weight: bold; }
+/* ==========================
+   CARDS SECTION
+========================== */
+.cards-container { width: 85%; max-width: 1100px; margin: auto; padding-top: 20px; padding-bottom: 20px; }
+.cards-body { background: #eef1f5; }
+.card { background: #fff; border-radius: 14px; padding: 25px 35px; margin-bottom: 22px; transition: transform var(--transition-fast); }
+.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-soft); }
+.Homecare-card { display: flex; justify-content: space-between; align-items: center; }
+.card-content { display: flex; align-items: center; gap: 18px; }
+.card-content img { width: 75px; }
+.card-content h2 { font-size: 34px; color: #444; }
+
+.btn { text-decoration: none; display: inline-block; border-radius: 8px; padding: 15px 55px; font-size: 19px; font-weight: bold; }
+.blue-btn { background: #0b76d1; color: #fff; }
+.light-btn { background: #e4effd; color: #0b76d1; }
+.white-btn { background: white; color: #0b76d1; }
+
+.vet-card { width: 100%; height: 180px; overflow: hidden; border-radius: 12px; }
+.vet-card img { width: 100%; height: auto; display: block; }
+.ask-card { display: flex; justify-content: space-between; align-items: center; }
+.ask-card h2 { font-size: 38px; color: #555; margin-bottom: 15px; }
+.ask-card p { color: #666; font-size: 20px; }
+.pharmacy-card { background-color: var(--primary-blue); width: 100%; height: auto; border-radius: 12px; color: #fff; text-align: center; }
+
+.last-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.mini-card { background: white; border-radius: 14px; padding: 25px; display: flex; justify-content: space-around; align-items: center; direction: ltr; }
+.mini-card img { width: 150px; }
+.mini-content h2 { color: #444; font-size: 32px; margin-bottom: 15px; }
+.mini-content p { color: #666; line-height: 1.7; margin-bottom: 20px; }
+.mini-content a { color: #0b76d1; text-decoration: none; font-weight: bold; }
+
+/* ==========================
+   OFFERS
+========================== */
+.offers { direction: rtl; background: #f5f7fa; }
+.offer-card { background: #fff; border: 1px solid #e5e5e5; border-radius: 12px; overflow: hidden; transition: .3s; }
+.offer-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,.12); }
+.offer-image { position: relative; }
+.offer-image img { width: 100%; height: 180px; object-fit: cover; }
+.discount { position: absolute; top: 10px; right: 10px; background: #e60023; color: #fff; padding: 6px 12px; border-radius: 6px; font-size: 14px; font-weight: bold; }
+.offer-body { padding: 15px; text-align: center; }
+.offer-body h5 { font-weight: bold; margin-bottom: 15px; }
+.new-price { color: #0070cd; font-size: 22px; font-weight: bold; }
+.old-price { color: #999; text-decoration: line-through; margin-right: 10px; }
+
+/* ==========================
+   SPECIALITY SLIDER
+========================== */
+.speciality-slider { direction: rtl; background: #eef2f5; padding: 60px 0; }
+.specialitySwiper { padding: 10px 50px; }
+.speciality-card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.1); transition: .3s; }
+.speciality-card:hover { transform: translateY(-5px); }
+.speciality-card img { width: 100%; height: 220px; object-fit: cover; }
+.speciality-card h5 { text-align: center; padding: 18px; margin: 0; font-size: 22px; font-weight: 600; }
+
+/* ==========================
+   FEATURES & APP SECTION
+========================== */
+.features { max-width: 1200px; margin: 60px auto; padding: 0 20px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; }
+.feature i { font-size: 31px; color: #0b78d1; margin-bottom: 20px; }
+.feature h3 { color: #666666; font-size: 25px; font-weight: 800; margin-bottom: 20px; line-height: 1.3; }
+.feature p { color: #747272; font-size: 19px; line-height: 1.5; }
+
+.app-section { max-width: 1200px; margin: 30px auto; background: #0070cd; border-radius: 12px; display: flex; align-items: center; justify-content: space-around; padding-top: 30px; padding-right: 30px; }
+.app-image img { max-width: 320px; height: auto; display: block; margin: auto; }
+.app-content { flex: 1; color: #fff; text-align: center; }
+.app-content h2 { font-size: 50px; margin-bottom: 18px; }
+.app-content p { font-size: 23px; line-height: 1.8; margin-bottom: 30px; }
+.stores { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+.store-btn { background: #fff; color: #333; text-decoration: none; padding: 12px 17px; border-radius: 8px; font-size: 16px; display: flex; align-items: center; gap: 10px; }
+
+/* ==========================
+   SEARCH LINKS
+========================== */
+.search-links { direction: rtl; background: #eef0f2; padding: 50px 0; }
+.container-search-links { max-width: 1100px; margin: auto; display: flex; justify-content: space-between; gap: 30px; }
+.box { flex: 1; text-align: right; }
+.box h2 { font-size: 20px; color: #666; margin-bottom: 25px; font-weight: 700; }
+.tags { display: flex; flex-wrap: wrap; gap: 12px; justify-content: flex-start; }
+.tags a { text-decoration: none; background: #fff; color: #666; padding: 7px 12px; border-radius: 6px; font-size: 14px; transition: .3s; }
+.tags a:hover { background: #0d73c8; color: white; }
+
+/* =======================================
+   FOOTER (إزالة الـ Underline وإضافة الأنيميشن)
+======================================= */
+.footer { background-color: rgb(0, 112, 205); overflow: hidden; }
+.footer .logo { width: 140px; }
+
+.footer a {
+    color: #ffffff; 
+    text-decoration: none !important; /* فرض إزالة الخط تماماً */
+    font-size: 14px;
+    transition: var(--transition-fast);
+    display: inline-block;
+}
+
+/* تعديل الـ Hover بدون underline وحفظ تفتيح اللون */
+.footer a:hover {
+    color: #dbeeff !important; 
+    text-decoration: none !important; /* تأكيد إزالة الـ underline عند الـ hover */
+}
+
+.footer li { margin-bottom: 10px; }
+.footer .social a { font-size: 24px; transition: transform 0.3s; }
+.footer .social a:hover { transform: translateY(-3px); }
+.footer .store-img { width: 130px; cursor: pointer; }
+
+/* ==========================
+   RESPONSIVE (MEDIA QUERIES)
+========================== */
+@media (max-width: 992px) {
+    .slider-section { height: auto; min-height: 100vh; }
+    .hero-content-wrapper { position: relative !important; transform: none !important; top: 0 !important; left: 0 !important; padding-top: 90px; padding-bottom: 40px; }
+    .search-form { flex-wrap: wrap; height: auto; border: none; background: transparent; box-shadow: none; }
+    .search-field { flex-basis: calc(50% - 8px); margin: 4px; height: 65px; background-color: var(--bg-white); border: 1px solid var(--border-color) !important; border-radius: var(--border-radius-main) !important; }
+    .submit-btn { flex-basis: 100%; margin: 4px; height: 60px; border-radius: var(--border-radius-main) !important; }
+    .features { grid-template-columns: repeat(2, 1fr); }
+    .app-section { flex-direction: column-reverse; padding: 30px 20px; }
+    .last-row { grid-template-columns: 1fr; }
+    .container-search-links { flex-direction: column; }
+}
+
+@media (max-width: 768px) {
+    .tabs-header { flex-direction: column; }
+    .search-field { flex-basis: 100%; }
+    .features { grid-template-columns: 1fr; text-align: center; }
+    .Homecare-card, .ask-card { flex-direction: column; text-align: center; }
+    .mini-card { flex-direction: column-reverse; text-align: center; direction: rtl; }
+}

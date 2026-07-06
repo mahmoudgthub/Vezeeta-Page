@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Vezeeta</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body>
+    <!-- Start Header Section -->
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm">
+        <div class="container d-flex justify-content-between align-items-center">
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav align-items-lg-center">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Egypt.svg/1920px-Flag_of_Egypt.svg.png"
+                                width="25" class="me-1" alt="Egypt"> مصر
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#"><img
+                                        src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Egypt.svg/1920px-Flag_of_Egypt.svg.png"
+                                        width="20" alt="Egypt"> مصر</a></li>
+                            <li><a class="dropdown-item" href="#"><img
+                                        src="https://i.ebayimg.com/images/g/q0kAAOSwAY5kZRsT/s-l1600.webp" width="20"
+                                        alt="KSA"> السعودية</a></li>
+                            <li><a class="dropdown-item" href="#"><img
+                                        src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_United_Arab_Emirates.svg/1920px-Flag_of_the_United_Arab_Emirates.svg.png"
+                                        width="20" alt="UAE"> الإمارات</a></li>
+                            <li><a class="dropdown-item" href="#"><img
+                                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREb_FXW93C3Mdp7y0UUBWvdUBHWv-7qY0HLs8jpgSuVQ&s=10"
+                                        width="20" alt="Lebanon"> لبنان</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="#">English</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="Contact Us.html">اتصل بنا</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="Doctors.html">فيزيتا للأطباء</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="login.html">دخول</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="Register.html">
+                            <button class="btn btn-outline-light"> انضم الآن</button>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div>
+                <button id="themeBtn" class="btn btn-outline-light">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <a class="navbar-brand ms-lg-4" href="index.html">
+                    <img src="https://cdn-react.vezeeta.com/vezeeta-web-reactjs/jenkins-102/images/whitelogowithdotcom.png"
+                        alt="Vezeeta Logo">
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- End Header Section -->
+
+    <!-- Start Login Section -->
+    <main class="login-page">
+        <div class="login-card">
+            <div class="login-card-header">
+                <h1>دخول</h1>
+            </div>
+
+            <div class="login-card-body">
+                <form id="form-login" action="../Vezeeta slider/index.html" class="form">
+                    <div class="form-group">
+                        <label for="mobile">الموبايل او البريد الالكتروني <span class="required">*</span></label>
+                        <input type="text" id="mobile" name="mobile" />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">كلمة المرور <span class="required">*</span></label>
+                        <input type="password" id="password" name="password" />
+                    </div>
+
+                    <button onclick="window.location.href='home.html'" class="btn-login" type="submit">دخول</button>
+
+                    <div class="form-options">
+                        <label class="remember-label">
+                            <span>تذكرني</span>
+                            <input type="checkbox" name="remember" />
+                        </label>
+                        <a href="#" class="forgot-link">نسيت كلمة المرور؟</a>
+                    </div>
+                </form>
+
+                <div class="divider">
+                    <span class="divider-text">او</span>
+                </div>
+
+                <button class="btn-facebook" type="button">
+                    فعل حسابك مع فيسبوك
+                    <i class="fa-brands fa-facebook-f"></i>
+                </button>
+
+                <div class="login-card-footer">
+                    <span class="signup-text">مستخدم جديد ؟</span>
+                    <a href="Register.html" class="join-link">انضم الان</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- End Login Section -->
+    <!-- Start Footer Section -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg">
+                    <img src="https://cdn-react.vezeeta.com/vezeeta-web-reactjs/jenkins-102/images/whitelogowithdotcom.png"
+                        class="logo mb-3" alt="Logo">
+                    <ul class="list-unstyled">
+                        <li><a href="#">من نحن</a></li>
+                        <li><a href="#">فريق فيزيتا</a></li>
+                        <li><a href="#">وظائف</a></li>
+                        <li><a href="#">الصحافة</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-6 col-lg">
+                    <h5>ابحث عن طريق</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">التخصص</a></li>
+                        <li><a href="#">المنطقة</a></li>
+                        <li><a href="#">التأمين</a></li>
+                        <li><a href="#">المستشفى</a></li>
+                        <li><a href="#">المركز</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-6 col-lg">
+                    <h5>هل أنت طبيب ؟</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">انضم إلى أطباء فيزيتا</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-6 col-lg">
+                    <h5>تحتاج المساعدة ؟</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">مكتبة طبية</a></li>
+                        <li><a href="#">اتصل بنا</a></li>
+                        <li><a href="#">شروط الاستخدام</a></li>
+                        <li><a href="#">اتفاقية الخصوصية</a></li>
+                        <li><a href="#">اتفاقية الخصوصية للأطباء</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-6 col-lg apps text-center">
+                    <a href="https://play.google.com/store" target="_blank">
+                        <img src="https://png.pngtree.com/png-clipart/20230916/original/pngtree-google-play-app-icon-vector-png-image_12256664.png"
+                            class="store-img " alt="Google Play">
+                    </a>
+                    <a href="https://www.apple.com/app-store/" target="_blank">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO8xABY3fhWWF1UP8YFFjP4NSThVyQiHlVCsx_fM0SLQ&s=10"
+                            class="store-img" alt="App Store">
+                    </a>
+                    <div class="social">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- End Footer Section -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/login.js"></script>
+
+    <!-- Local Storage -->
+    <script>
+        document.getElementById("form-login").addEventListener("submit", function (e) {
+            e.preventDefault();
+            // Data From Form
+            let mail = document.getElementById("mobile").value;
+            let password = document.getElementById("password").value;
+
+            // Data From Local Storage
+            let UserMail = localStorage.getItem("phone");
+            let UserPassword = localStorage.getItem("password");
+            let UserEmail = localStorage.getItem("email")
+            console.log(UserMail, UserPassword, UserEmail)
+            console.log(mail, password)
+            if (mail === UserMail || mail === UserEmail && password === UserPassword) {
+                alert("Login Successful");
+                window.location.href = "../Vezeeta slider/index.html";
+            } else {
+                alert("Invalid User Mail or Password");
+            }
+        })
+
+    </script>
+</body>
+
+</html>

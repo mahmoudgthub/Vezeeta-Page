@@ -1,0 +1,36 @@
+/* الوضع الليلي */
+
+body.dark-mode{
+    background:#121212;
+    color:#fff;
+    transition:.3s;
+}
+
+body.dark-mode .navbar{
+    background:#1b1b1b !important;
+}
+
+body.dark-mode .search-wrapper{
+    background:#1f1f1f;
+}
+
+body.dark-mode .dropdown-menu{
+    background:#2a2a2a;
+}
+
+body.dark-mode .dropdown-item{
+    color:#fff;
+}
+
+body.dark-mode .dropdown-item:hover{
+    background:#3a3a3a;
+}
+
+body.dark-mode .card{
+    background:#1f1f1f;
+    color:#fff;
+}
+
+body.dark-mode footer{
+    background:#181818;
+}
